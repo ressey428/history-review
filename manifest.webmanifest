@@ -1,0 +1,18 @@
+{
+  "name": "中国近现代史纲要 · 2026秋题库",
+  "short_name": "史纲题库",
+  "description": "中国近现代史纲要 2026 秋期末复习题库：8 个专题、259 道选择题与 20 道主观题，支持离线刷题、错题本、收藏与学习统计。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3eee4",
+  "theme_color": "#a83426",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
