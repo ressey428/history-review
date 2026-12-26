@@ -1,5 +1,5 @@
 /* 离线缓存 Service Worker */
-const CACHE = 'gdsh-quiz-v1';
+const CACHE = 'gdsh-quiz-v2';
 const ASSETS = [
   './',
   'index.html',
@@ -11,10 +11,7 @@ const ASSETS = [
   'assets/data/part4.js',
   'assets/app.js',
   'manifest.webmanifest',
-  'favicon.svg',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'icons/apple-touch-icon.png'
+  'favicon.svg'
 ];
 
 self.addEventListener('install', event => {

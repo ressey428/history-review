@@ -23,7 +23,15 @@
 
 ## 本地预览
 
-纯静态站点，无需构建。任意静态服务器即可，例如 `npx serve .`。
+纯静态站点，无需构建。任意静态服务器即可，例如：
+
+```bash
+npx serve .
+# 或
+python -m http.server 8000
+```
+
+图标统一使用纯矢量 `favicon.svg`（含文字路径，不依赖字体），无需二进制 PNG 文件。
 
 ## 目录结构
 
@@ -35,7 +43,7 @@ assets/data/meta.js        题库元信息（window.QUIZ_DATA）
 assets/data/part1~4.js     题库数据分片，每个文件两个专题
 manifest.webmanifest       PWA 清单
 sw.js                      离线缓存 Service Worker
-favicon.svg                图标源文件（纯矢量路径）
+favicon.svg                图标源文件（纯矢量路径，不依赖字体，同时作为应用图标）
 ```
 
 ## 题库数据说明
